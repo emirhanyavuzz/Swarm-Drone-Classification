@@ -1,0 +1,115 @@
+[15:56:07] Veri seti yükleniyor: ../dataset/uav_swarm_data.csv ...
+[15:56:11] Veri yüklendi. (Satır: 4,142,200)
+[15:56:11] Dron bazlı feature aggregation yapılıyor...
+[15:56:12] Aggregation tamamlandı. Elde edilen Dron sayısı: 82844 (6627 etikete gürültü eklendi)
+
+======================================================================
+[ Model Eğitimi ve Değerlendirme Başlıyor ]
+======================================================================
+
+▶ Eğitiliyor: Random Forest
+  └ Süre: 5.20sn | Acc: 0.9418 | F1: 0.9314
+
+▶ Eğitiliyor: HistGradientBoosting
+  └ Süre: 1.22sn | Acc: 0.9418 | F1: 0.9314
+
+▶ Eğitiliyor: SVM (RBF)
+  └ Süre: 78.03sn | Acc: 0.0373 | F1: 0.0063
+
+▶ Eğitiliyor: KNN
+  └ Süre: 1.09sn | Acc: 0.9407 | F1: 0.9304
+
+▶ Eğitiliyor: Decision Tree
+  └ Süre: 1.61sn | Acc: 0.8710 | F1: 0.8772
+
+[15:57:39] Grafikler oluşturuluyor...
+======================================================================
+UAV SWARM ANOMALY DETECTION - CLASSIFICATION RESULTS
+======================================================================
+
+[RANDOM FOREST]
+Training Time : 5.196 saniye
+Accuracy      : 0.9418
+Macro F1Score : 0.9314
+              precision    recall  f1-score   support
+
+      Normal       0.94      1.00      0.97     14895
+     Jamming       0.93      0.42      0.58       561
+Sensor_Drift       0.94      0.46      0.62       563
+   Hijacking       0.94      0.41      0.57       550
+
+    accuracy                           0.94     16569
+   macro avg       0.94      0.57      0.68     16569
+weighted avg       0.94      0.94      0.93     16569
+--------------------------------------------------
+
+[HISTGRADIENTBOOSTING]
+Training Time : 1.222 saniye
+Accuracy      : 0.9418
+Macro F1Score : 0.9314
+              precision    recall  f1-score   support
+
+      Normal       0.94      1.00      0.97     14895
+     Jamming       0.93      0.42      0.58       561
+Sensor_Drift       0.94      0.46      0.62       563
+   Hijacking       0.94      0.41      0.57       550
+
+    accuracy                           0.94     16569
+   macro avg       0.94      0.57      0.68     16569
+weighted avg       0.94      0.94      0.93     16569
+--------------------------------------------------
+
+[SVM (RBF)]
+Training Time : 78.027 saniye
+Accuracy      : 0.0373
+Macro F1Score : 0.0063
+              precision    recall  f1-score   support
+
+      Normal       0.00      0.00      0.00     14895
+     Jamming       0.05      0.70      0.09       561
+Sensor_Drift       0.03      0.23      0.06       563
+   Hijacking       0.02      0.17      0.04       550
+
+    accuracy                           0.04     16569
+   macro avg       0.03      0.28      0.05     16569
+weighted avg       0.00      0.04      0.01     16569
+--------------------------------------------------
+
+[KNN]
+Training Time : 1.093 saniye
+Accuracy      : 0.9407
+Macro F1Score : 0.9304
+              precision    recall  f1-score   support
+
+      Normal       0.94      1.00      0.97     14895
+     Jamming       0.91      0.42      0.57       561
+Sensor_Drift       0.92      0.46      0.62       563
+   Hijacking       0.92      0.41      0.56       550
+
+    accuracy                           0.94     16569
+   macro avg       0.92      0.57      0.68     16569
+weighted avg       0.94      0.94      0.93     16569
+--------------------------------------------------
+
+[DECISION TREE]
+Training Time : 1.609 saniye
+Accuracy      : 0.8710
+Macro F1Score : 0.8772
+              precision    recall  f1-score   support
+
+      Normal       0.94      0.92      0.93     14895
+     Jamming       0.43      0.42      0.42       561
+Sensor_Drift       0.29      0.49      0.36       563
+   Hijacking       0.43      0.41      0.42       550
+
+    accuracy                           0.87     16569
+   macro avg       0.52      0.56      0.53     16569
+weighted avg       0.89      0.87      0.88     16569
+--------------------------------------------------
+
+
+
+🏆 EN İYİ MODEL (F1-Score'a göre): Random Forest ! 🏆
+Bütün grafikler '../results' klasörüne kaydedildi.
+
+[15:57:41] Tüm pipeline 93.3 saniyede tamamlandı.

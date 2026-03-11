@@ -1,0 +1,69 @@
+======================================================================
+İHA Sürüsü Sentetik Veri Seti Üretici  (v2 — Streaming Telemetry)
+======================================================================
+  Toplam Sürü       : 1,500
+  Zaman adımı/dron  : 50
+    Normal  (Label 0) : 750  (50%)
+    Jamming (Label 1) : 250  (17%)
+    Sensor  (Label 2) : 250  (17%)
+    Hijack  (Label 3) : 250  (17%)
+  Dron/Sürü          : 10 – 100  (N(55,15) dağılımı)
+  Tahmini satır      : ~4,125,000
+----------------------------------------------------------------------
+  ✓   100/1500 sürü üretildi …
+  ✓   200/1500 sürü üretildi …
+  ✓   300/1500 sürü üretildi …
+  ✓   400/1500 sürü üretildi …
+  ✓   500/1500 sürü üretildi …
+  ✓   600/1500 sürü üretildi …
+  ✓   700/1500 sürü üretildi …
+  ✓   800/1500 sürü üretildi …
+  ✓   900/1500 sürü üretildi …
+  ✓  1000/1500 sürü üretildi …
+  ✓  1100/1500 sürü üretildi …
+  ✓  1200/1500 sürü üretildi …
+  ✓  1300/1500 sürü üretildi …
+  ✓  1400/1500 sürü üretildi …
+  ✓  1500/1500 sürü üretildi …
+
+======================================================================
+Veri seti kaydedildi → '../dataset/uav_swarm_data.csv'
+    Boyut (shape)    : (4142200, 18)
+    Sütunlar         : ['Unique_ID', 'Swarm_ID', 'UAV_ID', 'Timestamp', 'X', 'Y', 'Z', 'Dist_to_Centroid', 'Velocity', 'Accel', 'Yaw', 'Pitch', 'Roll', 'Battery_Level', 'Latency', 'RSSI', 'Neighbor_Count', 'Label']
+
+── Sürü bazlı anomali dağılımı ────────────────────────────────
+    Toplam sürü sayısı       : 1500 → OK ✓
+    Tamamen normal sürüler   : 750
+    Anomali içeren sürüler   : 750
+
+── Dron bazlı Label ataması ────────────────────────────────────
+    ℹ  Sadece anomali davranışı gösteren dronlar 1/2/3 label alır,
+       aynı sürüdeki normal dronlar label=0 olarak işaretlenir.
+
+── Dron başına zaman adımı ─────────────────────────────────────
+    Min : 50
+    Max : 50
+    Ort : 50.0
+
+── Satır bazlı Label dağılımı ──────────────────────────────────
+    0 (Normal         ) : 3,955,000  (95.5%)
+    1 (Jamming        ) :   62,100  (1.5%)
+    2 (Sensor_Drift   ) :   66,150  (1.6%)
+    3 (Hijacking      ) :   58,950  (1.4%)
+
+── Sınıf bazlı temel feature ortalamaları ─────────────────────
+                  Dist_to_Centroid  Velocity  Accel  Pitch  Roll  Latency   RSSI  Neighbor_Count  Battery_Level
+0 (Normal)                    2.98     15.00   0.00   1.99 -0.00    37.51 -59.85            5.50          90.02
+1 (Jamming)                   4.81     13.99   0.00   2.01 -0.02    46.08 -65.16            5.27          86.94
+2 (Sensor_Drift)              3.52     15.01   0.01   2.09 -0.05    37.42 -59.83            5.50          85.73
+3 (Hijacking)                 4.60     16.01  -0.00   2.99 -0.01    37.52 -59.76            5.49          90.17
+
+── Sürü başına dron istatistikleri ─────────────────────────────
+    Min : 11
+    Max : 100
+    Ort : 55.2
+    Std : 14.8
+
+======================================================================
+Toplam satır sayısı: 4,142,200
+Tamamlandı ✓

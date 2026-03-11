@@ -39,12 +39,12 @@ RNG = np.random.default_rng(42)
 
 # ── Sabitler ────────────────────────────────────────────────────────────────
 TOTAL_SWARMS     = 1_500
-NORMAL_RATIO     = 0.90 # Normal sürü sayısı arttırıldı (0.85 -> 0.90)
+NORMAL_RATIO     = 0.50 # Normal sürü sayısı %50'ye çekildi
 N_TIMESTAMPS     = 50              # her dron için zaman adımı sayısı
 
-N_NORMAL       = int(TOTAL_SWARMS * NORMAL_RATIO)          # 1 275
-N_ANOMALY      = TOTAL_SWARMS - N_NORMAL                    #   225
-N_PER_ANOMALY  = N_ANOMALY // 3                             #    75
+N_NORMAL       = int(TOTAL_SWARMS * NORMAL_RATIO)          # 750
+N_ANOMALY      = TOTAL_SWARMS - N_NORMAL                   # 750
+N_PER_ANOMALY  = N_ANOMALY // 3                            # 250
 
 
 # ── Sürü boyutu: N(55, 15), [10, 100] ──────────────────────────────────────

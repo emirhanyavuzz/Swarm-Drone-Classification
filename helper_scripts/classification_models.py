@@ -99,7 +99,7 @@ def get_models():
     return {
         "Random Forest": RandomForestClassifier(n_estimators=100, random_state=42, class_weight='balanced', n_jobs=-1),
         "HistGradientBoosting": HistGradientBoostingClassifier(learning_rate=0.1, max_iter=100, random_state=42),
-        "SVM (RBF)": SVC(kernel='rbf', probability=True, random_state=42, class_weight='balanced'),
+        "SVM (RBF)": SVC(kernel='rbf', probability=True, random_state=42, class_weight='balanced', max_iter=1000),
         "KNN": KNeighborsClassifier(n_neighbors=5, weights='distance', n_jobs=-1),
         "Decision Tree": DecisionTreeClassifier(random_state=42, class_weight='balanced', max_depth=10)
     }
