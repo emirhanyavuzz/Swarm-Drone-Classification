@@ -3,7 +3,7 @@ UAV SWARM ANOMALY DETECTION - CLASSIFICATION RESULTS
 ======================================================================
 
 [RANDOM FOREST]
-Training Time : 5.196 saniye
+Training Time : 4.530 saniye
 Accuracy      : 0.9418
 Macro F1Score : 0.9314
               precision    recall  f1-score   support
@@ -19,7 +19,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [HISTGRADIENTBOOSTING]
-Training Time : 1.222 saniye
+Training Time : 0.867 saniye
 Accuracy      : 0.9418
 Macro F1Score : 0.9314
               precision    recall  f1-score   support
@@ -35,7 +35,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [SVM (RBF)]
-Training Time : 78.027 saniye
+Training Time : 63.407 saniye
 Accuracy      : 0.0373
 Macro F1Score : 0.0063
               precision    recall  f1-score   support
@@ -51,7 +51,7 @@ weighted avg       0.00      0.04      0.01     16569
 --------------------------------------------------
 
 [KNN]
-Training Time : 1.093 saniye
+Training Time : 0.976 saniye
 Accuracy      : 0.9407
 Macro F1Score : 0.9304
               precision    recall  f1-score   support
@@ -67,7 +67,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [DECISION TREE]
-Training Time : 1.609 saniye
+Training Time : 1.599 saniye
 Accuracy      : 0.8710
 Macro F1Score : 0.8772
               precision    recall  f1-score   support

@@ -1,34 +1,34 @@
-[15:56:07] Veri seti yükleniyor: ../dataset/uav_swarm_data.csv ...
-[15:56:11] Veri yüklendi. (Satır: 4,142,200)
-[15:56:11] Dron bazlı feature aggregation yapılıyor...
-[15:56:12] Aggregation tamamlandı. Elde edilen Dron sayısı: 82844 (6627 etikete gürültü eklendi)
+[16:05:43] Veri seti yükleniyor: ../dataset/uav_swarm_data.csv ...
+[16:05:46] Veri yüklendi. (Satır: 4,142,200)
+[16:05:46] Dron bazlı feature aggregation yapılıyor...
+[16:05:47] Aggregation tamamlandı. Elde edilen Dron sayısı: 82844 (6627 etikete gürültü eklendi)
 
 ======================================================================
 [ Model Eğitimi ve Değerlendirme Başlıyor ]
 ======================================================================
 
 ▶ Eğitiliyor: Random Forest
-  └ Süre: 5.20sn | Acc: 0.9418 | F1: 0.9314
+  └ Süre: 4.53sn | Acc: 0.9418 | F1: 0.9314
 
 ▶ Eğitiliyor: HistGradientBoosting
-  └ Süre: 1.22sn | Acc: 0.9418 | F1: 0.9314
+  └ Süre: 0.87sn | Acc: 0.9418 | F1: 0.9314
 
 ▶ Eğitiliyor: SVM (RBF)
-  └ Süre: 78.03sn | Acc: 0.0373 | F1: 0.0063
+  └ Süre: 63.41sn | Acc: 0.0373 | F1: 0.0063
 
 ▶ Eğitiliyor: KNN
-  └ Süre: 1.09sn | Acc: 0.9407 | F1: 0.9304
+  └ Süre: 0.98sn | Acc: 0.9407 | F1: 0.9304
 
 ▶ Eğitiliyor: Decision Tree
-  └ Süre: 1.61sn | Acc: 0.8710 | F1: 0.8772
+  └ Süre: 1.60sn | Acc: 0.8710 | F1: 0.8772
 
-[15:57:39] Grafikler oluşturuluyor...
+[16:06:59] Grafikler oluşturuluyor...
 ======================================================================
 UAV SWARM ANOMALY DETECTION - CLASSIFICATION RESULTS
 ======================================================================
 
 [RANDOM FOREST]
-Training Time : 5.196 saniye
+Training Time : 4.530 saniye
 Accuracy      : 0.9418
 Macro F1Score : 0.9314
               precision    recall  f1-score   support
@@ -44,7 +44,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [HISTGRADIENTBOOSTING]
-Training Time : 1.222 saniye
+Training Time : 0.867 saniye
 Accuracy      : 0.9418
 Macro F1Score : 0.9314
               precision    recall  f1-score   support
@@ -60,7 +60,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [SVM (RBF)]
-Training Time : 78.027 saniye
+Training Time : 63.407 saniye
 Accuracy      : 0.0373
 Macro F1Score : 0.0063
               precision    recall  f1-score   support
@@ -76,7 +76,7 @@ weighted avg       0.00      0.04      0.01     16569
 --------------------------------------------------
 
 [KNN]
-Training Time : 1.093 saniye
+Training Time : 0.976 saniye
 Accuracy      : 0.9407
 Macro F1Score : 0.9304
               precision    recall  f1-score   support
@@ -92,7 +92,7 @@ weighted avg       0.94      0.94      0.93     16569
 --------------------------------------------------
 
 [DECISION TREE]
-Training Time : 1.609 saniye
+Training Time : 1.599 saniye
 Accuracy      : 0.8710
 Macro F1Score : 0.8772
               precision    recall  f1-score   support
@@ -112,4 +112,4 @@ weighted avg       0.89      0.87      0.88     16569
 🏆 EN İYİ MODEL (F1-Score'a göre): Random Forest ! 🏆
 Bütün grafikler '../results' klasörüne kaydedildi.
 
-[15:57:41] Tüm pipeline 93.3 saniyede tamamlandı.
+[16:07:00] Tüm pipeline 77.0 saniyede tamamlandı.

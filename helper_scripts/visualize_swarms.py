@@ -18,7 +18,7 @@ import matplotlib.colors as mcolors
 
 # ── Veri yükleme ─────────────────────────────────────────────────────────────
 print("Veri yükleniyor …")
-df = pd.read_csv("uav_swarm_data.csv")
+df = pd.read_csv("../dataset/uav_swarm_data.csv")
 print(f"  {len(df):,} satır, {df['Swarm_ID'].nunique()} sürü")
 
 LABEL_MAP = {
