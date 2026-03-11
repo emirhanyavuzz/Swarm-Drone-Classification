@@ -1,0 +1,84 @@
+======================================================================
+UAV SWARM ANOMALY DETECTION - CLASSIFICATION RESULTS
+======================================================================
+
+[RANDOM FOREST]
+Training Time : 0.725 saniye
+Accuracy      : 1.0000
+Macro F1Score : 1.0000
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00     16024
+     Jamming       1.00      1.00      1.00        48
+Sensor_Drift       1.00      1.00      1.00        50
+   Hijacking       1.00      1.00      1.00        46
+
+    accuracy                           1.00     16168
+   macro avg       1.00      1.00      1.00     16168
+weighted avg       1.00      1.00      1.00     16168
+--------------------------------------------------
+
+[HISTGRADIENTBOOSTING]
+Training Time : 0.464 saniye
+Accuracy      : 0.9992
+Macro F1Score : 0.9992
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00     16024
+     Jamming       0.82      0.96      0.88        48
+Sensor_Drift       1.00      1.00      1.00        50
+   Hijacking       0.93      0.89      0.91        46
+
+    accuracy                           1.00     16168
+   macro avg       0.94      0.96      0.95     16168
+weighted avg       1.00      1.00      1.00     16168
+--------------------------------------------------
+
+[SVM (RBF)]
+Training Time : 13.859 saniye
+Accuracy      : 0.9999
+Macro F1Score : 0.9999
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00     16024
+     Jamming       1.00      1.00      1.00        48
+Sensor_Drift       1.00      0.98      0.99        50
+   Hijacking       1.00      1.00      1.00        46
+
+    accuracy                           1.00     16168
+   macro avg       1.00      0.99      1.00     16168
+weighted avg       1.00      1.00      1.00     16168
+--------------------------------------------------
+
+[KNN]
+Training Time : 0.982 saniye
+Accuracy      : 0.9999
+Macro F1Score : 0.9999
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00     16024
+     Jamming       1.00      1.00      1.00        48
+Sensor_Drift       1.00      0.98      0.99        50
+   Hijacking       1.00      1.00      1.00        46
+
+    accuracy                           1.00     16168
+   macro avg       1.00      0.99      1.00     16168
+weighted avg       1.00      1.00      1.00     16168
+--------------------------------------------------
+
+[DECISION TREE]
+Training Time : 0.174 saniye
+Accuracy      : 0.9999
+Macro F1Score : 0.9999
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00     16024
+     Jamming       1.00      0.98      0.99        48
+Sensor_Drift       1.00      1.00      1.00        50
+   Hijacking       0.98      1.00      0.99        46
+
+    accuracy                           1.00     16168
+   macro avg       0.99      0.99      0.99     16168
+weighted avg       1.00      1.00      1.00     16168
+--------------------------------------------------
+
